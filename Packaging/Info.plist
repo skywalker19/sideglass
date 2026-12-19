@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>晨页</string>
+    <key>CFBundleDisplayName</key><string>晨页</string>
+    <key>CFBundleIdentifier</key><string>org.sideglass.settingspreview</string>
+    <key>CFBundleExecutable</key><string>Sideglass</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleIconFile</key><string>Sideglass.icns</string>
+    <key>CFBundleShortVersionString</key><string>1.0.1</string>
+    <key>CFBundleVersion</key><string>102</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>晨页读取你选定的提醒事项清单，并保存你从面板提交的新待办、编辑和完成状态。</string>
+    <key>NSRemindersUsageDescription</key>
+    <string>晨页读取你选定的提醒事项清单，并保存你从面板提交的新待办、编辑和完成状态。</string>
+    <key>NSCameraUsageDescription</key>
+    <string>开启摄像头手势后，晨页在本机识别手势，用于浏览待办和简报。画面不会保存或上传。</string>
+</dict>
+</plist>
